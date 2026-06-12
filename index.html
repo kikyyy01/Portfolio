@@ -1,0 +1,1191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Rikki Kurnia Fitra – Full-Stack Developer, AI & Machine Learning Enthusiast, and IT Support professional. Informatics Engineering graduate from Universitas Hang Tuah Pekanbaru." />
+  <meta name="keywords"
+    content="Rikki Kurnia Fitra, Full-Stack Developer, AI, Machine Learning, IT Support, Portfolio, Informatics Engineering" />
+  <meta name="author" content="Rikki Kurnia Fitra" />
+  <meta property="og:title" content="Rikki Kurnia Fitra – Portfolio" />
+  <meta property="og:description" content="Full-Stack Developer | AI & Machine Learning Enthusiast | IT Support" />
+  <meta property="og:type" content="website" />
+  <title>Rikki Kurnia Fitra – Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">RKF<span class="logo-dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+      <div class="hero-photo-wrapper reveal-up">
+        <div class="hero-photo">
+          <img src="profile.jpg" alt="Rikki Kurnia Fitra" class="hero-photo-img" />
+        </div>
+        <div class="photo-ring"></div>
+      </div>
+      <h1 class="hero-name reveal-up">Rikki Kurnia Fitra</h1>
+      <p class="hero-title reveal-up">
+        <span class="typed-text" id="typedText"></span><span class="cursor">|</span>
+      </p>
+      <p class="hero-tagline reveal-up">Turning ideas into impactful digital solutions.</p>
+      <div class="hero-cta reveal-up">
+        <a href="#projects" class="btn btn-primary" id="viewProjectsBtn">
+          <span>View Projects</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+        <a href="#contact" class="btn btn-secondary" id="contactMeBtn">
+          <span>Contact Me</span>
+        </a>
+      </div>
+      <div class="hero-socials reveal-up">
+        <a href="https://linkedin.com/in/rikkikurniafitra" target="_blank" rel="noopener" class="social-icon"
+          aria-label="LinkedIn" id="heroLinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+          </svg>
+        </a>
+        <a href="https://github.com" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub"
+          id="heroGitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+          </svg>
+        </a>
+        <a href="mailto:rikkkyurniafitra@gmail.com" class="social-icon" aria-label="Email" id="heroEmail">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll down</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Get to know me</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image reveal-left">
+          <div class="about-photos-duo">
+            <div class="about-photo-main">
+              <img src="graduation.jpg" alt="Rikki Kurnia Fitra – Wisuda" class="about-photo-img-duo" style="object-position: center 50%;" />
+            </div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-num">2+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">6+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">3+</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text reveal-right">
+          <h3>Informatics Engineering Graduate & Passionate Developer</h3>
+          <p>
+            I'm <strong>Rikki Kurnia Fitra</strong>, an Informatics Engineering graduate from
+            <strong>Universitas Hang Tuah Pekanbaru</strong> with a GPA of <strong>3.61/4.00</strong>.
+            I am deeply passionate about bridging the gap between cutting-edge technology and
+            real-world problem solving.
+          </p>
+          <p>
+            My core interests span <strong>Web Development</strong>, <strong>Artificial Intelligence</strong>,
+            <strong>Data Analytics</strong>, and <strong>IT Support</strong>. I thrive on analytical
+            thinking, enjoy complex problem-solving, and am always eager to learn and adopt new technologies.
+          </p>
+          <p>
+            Whether building a full-stack application, training an AI model, or maintaining critical
+            IT infrastructure, I bring dedication, precision, and creativity to every project I undertake.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <div class="highlight-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                </svg>
+              </div>
+              <div>
+                <strong>Universitas Hang Tuah Pekanbaru</strong>
+                <span>Informatics Engineering · GPA 3.61/4.00</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+              </div>
+              <div>
+                <strong>2+ Years of Hands-On Experience</strong>
+                <span>Industry internships & independent projects</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                </svg>
+              </div>
+              <div>
+                <strong>AI & ML Enthusiast</strong>
+                <span>Computer Vision, Deep Learning, Data Analytics</span>
+              </div>
+            </div>
+          </div>
+          <a href="mailto:rikkkyurniafitra@gmail.com" class="btn btn-primary" id="aboutContactBtn">
+            <span>Get in Touch</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">What I work with</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category reveal-up" style="--delay: 0ms">
+          <div class="skill-category-header">
+            <div class="skill-cat-icon frontend">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+            </div>
+            <h3>Frontend</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="90">HTML<span class="skill-level">90%</span></span>
+            <span class="skill-tag" data-level="85">CSS<span class="skill-level">85%</span></span>
+            <span class="skill-tag" data-level="80">JavaScript<span class="skill-level">80%</span></span>
+            <span class="skill-tag" data-level="75">React<span class="skill-level">75%</span></span>
+            <span class="skill-tag" data-level="80">Tailwind CSS<span class="skill-level">80%</span></span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up" style="--delay: 100ms">
+          <div class="skill-category-header">
+            <div class="skill-cat-icon backend">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg>
+            </div>
+            <h3>Backend</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="80">PHP<span class="skill-level">80%</span></span>
+            <span class="skill-tag" data-level="75">Firebase<span class="skill-level">75%</span></span>
+            <span class="skill-tag" data-level="70">REST API<span class="skill-level">70%</span></span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up" style="--delay: 200ms">
+          <div class="skill-category-header">
+            <div class="skill-cat-icon ai">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="3" />
+                <path
+                  d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83" />
+              </svg>
+            </div>
+            <h3>AI & Data</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="85">Python<span class="skill-level">85%</span></span>
+            <span class="skill-tag" data-level="75">Machine Learning<span class="skill-level">75%</span></span>
+            <span class="skill-tag" data-level="70">Deep Learning<span class="skill-level">70%</span></span>
+            <span class="skill-tag" data-level="72">Computer Vision<span class="skill-level">72%</span></span>
+            <span class="skill-tag" data-level="78">Power BI<span class="skill-level">78%</span></span>
+            <span class="skill-tag" data-level="80">Data Analysis<span class="skill-level">80%</span></span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up" style="--delay: 300ms">
+          <div class="skill-category-header">
+            <div class="skill-cat-icon tools">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z" />
+              </svg>
+            </div>
+            <h3>Tools</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="85">Git & GitHub<span class="skill-level">85%</span></span>
+            <span class="skill-tag" data-level="80">Canva<span class="skill-level">80%</span></span>
+            <span class="skill-tag" data-level="70">Adobe Photoshop<span class="skill-level">70%</span></span>
+            <span class="skill-tag" data-level="65">Adobe Illustrator<span class="skill-level">65%</span></span>
+            <span class="skill-tag" data-level="70">Android Studio<span class="skill-level">70%</span></span>
+            <span class="skill-tag" data-level="90">Microsoft Office<span class="skill-level">90%</span></span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section experience">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">My journey</span>
+        <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-connector"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div class="timeline-badge kampus-merdeka">MBKM</div>
+              <span class="timeline-date">2023</span>
+            </div>
+            <h3 class="timeline-role">Programmer / IT Support Intern</h3>
+            <p class="timeline-company">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
+                <polyline points="9 22 9 12 15 12 15 22" />
+              </svg>
+              Studi Independen Kampus Merdeka
+            </p>
+            <ul class="timeline-list">
+              <li>Led a software development project from ideation to deployment.</li>
+              <li>Developed an AI-based pest disease detection application using Computer Vision and Deep Learning.</li>
+              <li>Applied full AI lifecycle: data collection, model training, evaluation, and deployment.</li>
+              <li>Leveraged machine learning frameworks and Python programming for model development.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Python</span>
+              <span>Machine Learning</span>
+              <span>Computer Vision</span>
+              <span>AI Development</span>
+            </div>
+          </div>
+          <div class="timeline-images">
+            <img src="msib.jpeg" alt="MSIB Kampus Merdeka">
+            <img src="orbit.jpeg" alt="Orbit Future Academy">
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-connector"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div class="timeline-badge organization">ORGANIZATION</div>
+              <span class="timeline-date">2021 - 2023</span>
+            </div>
+            <h3 class="timeline-role">Student Committee Member</h3>
+            <p class="timeline-company">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+              Universitas Hang Tuah Pekanbaru
+            </p>
+            <ul class="timeline-list">
+              <li>Organized community service activities, including visiting orphanages and sharing basic necessities.</li>
+              <li>Served on the organizing committee for Mobile Legends, PUBG, and futsal esports competitions.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Event Organizing</span>
+              <span>Social Outreach</span>
+              <span>Teamwork</span>
+              <span>Public Relations</span>
+            </div>
+          </div>
+          <div class="timeline-images" style="left: 0; right: auto;">
+            <img src="organisasi.jpeg" alt="Student Committee Group Photo" style="width: 100%; max-height: 260px; object-fit: cover; padding: 0; background: transparent; border: 1px solid var(--border);">
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div class="timeline-badge it-support">IT</div>
+              <span class="timeline-date">2019</span>
+            </div>
+            <h3 class="timeline-role">IT Support Intern</h3>
+            <p class="timeline-company">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
+                <polyline points="9 22 9 12 15 12 15 22" />
+              </svg>
+              Tembilahan Computer Center
+            </p>
+            <ul class="timeline-list">
+              <li>Performed hardware and software installation, configuration, and maintenance.</li>
+              <li>Maintained and troubleshot network infrastructure ensuring optimal connectivity.</li>
+              <li>Deployed and supported operating system installations across multiple workstations.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Hardware</span>
+              <span>Networking</span>
+              <span>OS Deployment</span>
+              <span>Troubleshooting</span>
+            </div>
+          </div>
+          <div class="timeline-images">
+            <img src="uhtp.jpeg" alt="Universitas Hang Tuah Pekanbaru">
+            <img src="tcc.jpeg" alt="Tembilahan Computer Center">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">What I've built</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card reveal-up" style="--delay: 0ms" id="projectFastMate">
+          <div class="project-slider" id="sliderFastMate">
+            <div class="project-slides">
+              <div class="slide"><img src="fastmate1.jpeg" alt="FastMate – Jadwal Shalat"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+              <div class="slide"><img src="fastmate2.jpeg" alt="FastMate – Tracker Puasa"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+              <div class="slide"><img src="fastmate3.jpeg" alt="FastMate – Niat & Doa"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+            </div>
+            <button class="slide-btn slide-prev" onclick="window.slideGo('sliderFastMate', -1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <button class="slide-btn slide-next" onclick="window.slideGo('sliderFastMate', 1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+            <div class="slide-dots">
+              <span class="slide-dot active" onclick="window.slideTo('sliderFastMate', 0)"></span>
+              <span class="slide-dot" onclick="window.slideTo('sliderFastMate', 1)"></span>
+              <span class="slide-dot" onclick="window.slideTo('sliderFastMate', 2)"></span>
+            </div>
+          </div>
+          <div class="project-card-header">
+            <div class="project-icon web">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+                <path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z" />
+              </svg>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link" aria-label="View FastMate on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">FastMate</h3>
+          <p class="project-desc">A full-stack web application designed to help users track Sunnah fasting routines and
+            monitor their progress with detailed analytics and reminders.</p>
+          <div class="project-tech">
+            <span>React</span>
+            <span>PHP</span>
+            <span>Firebase</span>
+            <span>REST API</span>
+          </div>
+          <div class="project-card-footer">
+            <span class="project-type">Full-Stack Web App</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up featured" style="--delay: 100ms" id="projectDanaKita">
+          <div class="project-slider" id="sliderDanaKita">
+            <div class="project-slides">
+              <div class="slide"><img src="gambardanakita1.jpeg" alt="DanaKita Screenshot 1"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+              <div class="slide"><img src="gambardanakita2.jpeg" alt="DanaKita Screenshot 2"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+            </div>
+            <button class="slide-btn slide-prev" onclick="window.slideGo('sliderDanaKita', -1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <button class="slide-btn slide-next" onclick="window.slideGo('sliderDanaKita', 1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+            <div class="slide-dots">
+              <span class="slide-dot active" onclick="window.slideTo('sliderDanaKita', 0)"></span>
+              <span class="slide-dot" onclick="window.slideTo('sliderDanaKita', 1)"></span>
+            </div>
+          </div>
+          <div class="project-card-header">
+            <div class="project-icon finance">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="1" x2="12" y2="23" />
+                <path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" />
+              </svg>
+            </div>
+            <div class="project-links">
+              <span class="featured-badge">Featured</span>
+              <a href="#" class="project-link" aria-label="View DanaKita on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">DanaKita</h3>
+          <p class="project-desc">A comprehensive full-stack personal finance management application enabling users to
+            track income, expenses, and budgets with smart categorization and insightful charts.</p>
+          <div class="project-tech">
+            <span>React</span>
+            <span>TypeScript</span>
+            <span>Firebase</span>
+            <span>Tailwind</span>
+          </div>
+          <div class="project-card-footer">
+            <span class="project-type">Full-Stack Web App</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up" style="--delay: 200ms" id="projectDiseaseDetection">
+          <div class="project-slider" id="sliderDiseaseDetection">
+            <div class="project-slides">
+              <div class="slide"><img src="gambarpendeteksidaun1.jpg" alt="Disease Detection – Hasil Prediksi Penyakit"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+              <div class="slide"><img src="gambarpendeteksidaun2.jpg" alt="Disease Detection – Upload Foto Tanaman"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+            </div>
+            <button class="slide-btn slide-prev" onclick="window.slideGo('sliderDiseaseDetection', -1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <button class="slide-btn slide-next" onclick="window.slideGo('sliderDiseaseDetection', 1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+            <div class="slide-dots">
+              <span class="slide-dot active" onclick="window.slideTo('sliderDiseaseDetection', 0)"></span>
+              <span class="slide-dot" onclick="window.slideTo('sliderDiseaseDetection', 1)"></span>
+            </div>
+          </div>
+          <div class="project-card-header">
+            <div class="project-icon ai">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+              </svg>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link" aria-label="View Disease Detection on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Disease Detection App</h3>
+          <p class="project-desc">An AI-powered mobile and web application that detects diseases on pest-infested leaves
+            using Computer Vision and Deep Learning models with high accuracy.</p>
+          <div class="project-tech">
+            <span>Python</span>
+            <span>Deep Learning</span>
+            <span>Computer Vision</span>
+            <span>TensorFlow</span>
+          </div>
+          <div class="project-card-footer">
+            <span class="project-type">AI / Computer Vision</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up" style="--delay: 300ms" id="projectSentiment">
+          <div class="project-slider" id="sliderSentiment">
+            <div class="project-slides">
+              <div class="slide"><img src="sentiment1.jpeg" alt="Sentiment Analysis MBKM Screenshot 1"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+              <div class="slide"><img src="sentiment2.jpeg" alt="Sentiment Analysis MBKM Screenshot 2"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+              <div class="slide"><img src="sentiment3.jpeg" alt="Sentiment Analysis MBKM Screenshot 3"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+            </div>
+            <button class="slide-btn slide-prev" onclick="window.slideGo('sliderSentiment', -1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <button class="slide-btn slide-next" onclick="window.slideGo('sliderSentiment', 1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+            <div class="slide-dots">
+              <span class="slide-dot active" onclick="window.slideTo('sliderSentiment', 0)"></span>
+              <span class="slide-dot" onclick="window.slideTo('sliderSentiment', 1)"></span>
+              <span class="slide-dot" onclick="window.slideTo('sliderSentiment', 2)"></span>
+            </div>
+          </div>
+          <div class="project-card-header">
+            <div class="project-icon data">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+              </svg>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link" aria-label="View Sentiment Analysis on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Sentiment Analysis MBKM</h3>
+          <p class="project-desc">A comparative sentiment analysis project implementing Naive Bayes and Support Vector
+            Machine (SVM) algorithms to classify MBKM program feedback.</p>
+          <div class="project-tech">
+            <span>Python</span>
+            <span>Naive Bayes</span>
+            <span>SVM</span>
+            <span>NLP</span>
+          </div>
+          <div class="project-card-footer">
+            <span class="project-type">Machine Learning / NLP</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up" style="--delay: 400ms" id="projectYOLO">
+          <div class="project-slider" id="sliderYOLO">
+            <div class="project-slides">
+              <div class="slide"><img src="pendeteksi1.jpeg" alt="YOLOv4 Object Detection – Webcam"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+              <div class="slide"><img src="pendeteksi2.jpeg" alt="YOLOv4 Face Detection – Jumlah Wajah"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+              <div class="slide"><img src="pa masker2.jpg" alt="YOLOv4 Face Mask Detection"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+            </div>
+            <button class="slide-btn slide-prev" onclick="window.slideGo('sliderYOLO', -1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <button class="slide-btn slide-next" onclick="window.slideGo('sliderYOLO', 1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+            <div class="slide-dots">
+              <span class="slide-dot active" onclick="window.slideTo('sliderYOLO', 0)"></span>
+              <span class="slide-dot" onclick="window.slideTo('sliderYOLO', 1)"></span>
+              <span class="slide-dot" onclick="window.slideTo('sliderYOLO', 2)"></span>
+            </div>
+          </div>
+          <div class="project-card-header">
+            <div class="project-icon cv">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link" aria-label="View YOLOv4 project on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Computer Vision YOLOv4</h3>
+          <p class="project-desc">A real-time object detection system built with Darknet YOLOv4, capable of accurately
+            detecting and classifying multiple objects in images and video streams.</p>
+          <div class="project-tech">
+            <span>Python</span>
+            <span>YOLOv4</span>
+            <span>Darknet</span>
+            <span>OpenCV</span>
+          </div>
+          <div class="project-card-footer">
+            <span class="project-type">Computer Vision</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up" style="--delay: 500ms" id="projectPowerBI">
+          <div class="project-slider" id="sliderPowerBI">
+            <div class="project-slides">
+              <div class="slide"><img src="powerBI1.png" alt="Power BI – WBP Budget Report 2016-2024"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+              <div class="slide"><img src="powerbi2.png" alt="Power BI – Sales Transaction Myshop"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+            </div>
+            <button class="slide-btn slide-prev" onclick="window.slideGo('sliderPowerBI', -1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <button class="slide-btn slide-next" onclick="window.slideGo('sliderPowerBI', 1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+            <div class="slide-dots">
+              <span class="slide-dot active" onclick="window.slideTo('sliderPowerBI', 0)"></span>
+              <span class="slide-dot" onclick="window.slideTo('sliderPowerBI', 1)"></span>
+            </div>
+          </div>
+          <div class="project-card-header">
+            <div class="project-icon bi">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="18" y="3" width="4" height="18" />
+                <rect x="10" y="8" width="4" height="13" />
+                <rect x="2" y="13" width="4" height="8" />
+              </svg>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link" aria-label="View Power BI project">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Power BI Dashboard</h3>
+          <p class="project-desc">An interactive business intelligence dashboard built in Power BI, providing
+            comprehensive analytics, KPI tracking, and data-driven decision-making insights.</p>
+          <div class="project-tech">
+            <span>Power BI</span>
+            <span>DAX</span>
+            <span>Data Modeling</span>
+            <span>Excel</span>
+          </div>
+          <div class="project-card-footer">
+            <span class="project-type">Business Intelligence</span>
+          </div>
+        </div>
+
+        <!-- Wheeled Robot Project -->
+        <div class="project-card reveal-up" style="--delay: 600ms" id="projectRobot">
+          <div class="project-slider" id="sliderRobot">
+            <div class="project-slides">
+              <div class="slide"><img src="robot1.jpeg" alt="Wheeled Robot Screenshot 1"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+              <div class="slide"><img src="robot2.jpeg" alt="Wheeled Robot Screenshot 2"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+            </div>
+            <button class="slide-btn slide-prev" onclick="window.slideGo('sliderRobot', -1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <button class="slide-btn slide-next" onclick="window.slideGo('sliderRobot', 1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+            <div class="slide-dots">
+              <span class="slide-dot active" onclick="window.slideTo('sliderRobot', 0)"></span>
+              <span class="slide-dot" onclick="window.slideTo('sliderRobot', 1)"></span>
+            </div>
+          </div>
+          <div class="project-card-header">
+            <div class="project-icon robot">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="7" y="11" width="10" height="9" rx="1" />
+                <path d="M10 11V8a2 2 0 114 0v3" />
+                <circle cx="10" cy="15" r="1" fill="currentColor" stroke="none" />
+                <circle cx="14" cy="15" r="1" fill="currentColor" stroke="none" />
+                <path d="M8 20h2m4 0h2" />
+                <path d="M12 2v3M9 4h6" />
+              </svg>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link" aria-label="View Robot project on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Wheeled Robot</h3>
+          <p class="project-desc">Creating a Wheeled Robot with Android-Based Control — a hardware-software integration
+            project enabling real-time robot navigation via a custom Android application over Bluetooth.</p>
+          <div class="project-tech">
+            <span>Arduino</span>
+            <span>Android</span>
+            <span>Bluetooth</span>
+            <span>C++</span>
+          </div>
+          <div class="project-card-footer">
+            <span class="project-type">Robotics / IoT</span>
+          </div>
+        </div>
+
+        <!-- Logo Design Project -->
+        <div class="project-card reveal-up" style="--delay: 700ms" id="projectLogo">
+          <div class="project-slider" id="sliderLogo">
+            <div class="project-slides">
+              <div class="slide"><img src="logo1 .jpeg" alt="Logo Design 1"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+              <div class="slide"><img src="logo2.jpeg" alt="Logo Design 2"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+              <div class="slide"><img src="logo3.jpg" alt="Logo Design 3"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+              <div class="slide"><img src="kameraa1.jpeg" alt="Photography 1"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+              <div class="slide"><img src="kamera2.jpeg" alt="Photography 2"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+              <div class="slide"><img src="kemera3.jpeg" alt="Photography 3"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+              <div class="slide"><img src="kamera4.jpeg" alt="Photography 4"
+                  onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+            </div>
+            <button class="slide-btn slide-prev" onclick="window.slideGo('sliderLogo', -1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <button class="slide-btn slide-next" onclick="window.slideGo('sliderLogo', 1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+            <div class="slide-dots">
+              <span class="slide-dot active" onclick="window.slideTo('sliderLogo', 0)"></span>
+              <span class="slide-dot" onclick="window.slideTo('sliderLogo', 1)"></span>
+              <span class="slide-dot" onclick="window.slideTo('sliderLogo', 2)"></span>
+              <span class="slide-dot" onclick="window.slideTo('sliderLogo', 3)"></span>
+              <span class="slide-dot" onclick="window.slideTo('sliderLogo', 4)"></span>
+              <span class="slide-dot" onclick="window.slideTo('sliderLogo', 5)"></span>
+              <span class="slide-dot" onclick="window.slideTo('sliderLogo', 6)"></span>
+            </div>
+          </div>
+          <div class="project-card-header">
+            <div class="project-icon design">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 19l7-7 3 3-7 7-3-3z" />
+                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+                <path d="M2 2l7.586 7.586" />
+                <circle cx="11" cy="11" r="2" />
+              </svg>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link" aria-label="View Logo Design project">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Logo Design & Fotografi</h3>
+          <p class="project-desc">A collection of professional logo designs and photography works crafted using Canva, Adobe Photoshop, and Adobe Illustrator, combining creativity and strong visual identity principles.</p>
+          <div class="project-tech">
+            <span>Canva</span>
+            <span>Adobe Photoshop</span>
+            <span>Adobe Illustrator</span>
+            <span>CorelDraw</span>
+          </div>
+          <div class="project-card-footer">
+            <span class="project-type">Graphic Design</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications" class="section certifications">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Credentials</span>
+        <h2 class="section-title">Certifi<span class="gradient-text">cations</span></h2>
+      </div>
+      <div class="cert-grid">
+
+        <div class="cert-card reveal-up" style="--delay: 0ms" id="certResearch">
+          <div class="project-slider" id="sliderCertResearch">
+            <div class="project-slides">
+              <div class="slide placeholder">
+                <div class="placeholder-content">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                    <circle cx="8.5" cy="8.5" r="1.5" />
+                    <polyline points="21 15 16 10 5 21" />
+                  </svg>
+                  <span>Insert Photo Here</span>
+                </div>
+              </div>
+            </div>
+            <button class="slide-btn slide-prev" onclick="window.slideGo('sliderCertResearch', -1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <button class="slide-btn slide-next" onclick="window.slideGo('sliderCertResearch', 1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+            <div class="slide-dots">
+              <span class="slide-dot active" onclick="window.slideTo('sliderCertResearch', 0)"></span>
+            </div>
+          </div>
+          <div class="cert-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+          </div>
+          <div class="cert-content">
+            <h3>Research to Insight</h3>
+            <p>Advanced research methodology and data interpretation for actionable business insights.</p>
+          </div>
+          <div class="cert-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+            Certified
+          </div>
+        </div>
+
+        <div class="cert-card reveal-up" style="--delay: 150ms" id="certMBKM">
+          <div class="project-slider" id="sliderCertMBKM">
+            <div class="project-slides">
+              <div class="slide"><img src="magang.jpeg" alt="Sertifikat Tembilahan Computer Center" onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+            </div>
+            <button class="slide-btn slide-prev" onclick="window.slideGo('sliderCertMBKM', -1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <button class="slide-btn slide-next" onclick="window.slideGo('sliderCertMBKM', 1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+            <div class="slide-dots">
+              <span class="slide-dot active" onclick="window.slideTo('sliderCertMBKM', 0)"></span>
+            </div>
+          </div>
+          <div class="cert-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+              <path d="M6 12v5c3 3 9 3 12 0v-5" />
+            </svg>
+          </div>
+          <div class="cert-content">
+            <h3>Tembilahan Computer Center</h3>
+            <ul style="text-align: left; padding-left: 20px; font-size: 0.9rem; color: var(--text-light); margin-top: 10px;">
+              <li style="margin-bottom: 5px;">Hardware (PC, server, printer, scanner, router) and software installation & configuration, including routine updates, security, data backup & recovery.</li>
+              <li>Diagnose and repair problems with hardware, software, OS (Windows/Linux/macOS), drivers, and network</li>
+            </ul>
+          </div>
+          <div class="cert-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+            Certified
+          </div>
+        </div>
+
+        <div class="cert-card reveal-up" style="--delay: 300ms" id="certOrbit">
+          <div class="project-slider" id="sliderCertOrbit">
+            <div class="project-slides">
+              <div class="slide"><img src="stfkt1.jpeg" alt="Sertifikat Orbit 1" onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+              <div class="slide"><img src="stfkt2.jpeg" alt="Sertifikat Orbit 2" onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+              <div class="slide"><img src="stfkt3.jpeg" alt="Sertifikat Orbit 3" onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+              <div class="slide"><img src="stfkt4.jpeg" alt="Sertifikat Orbit 4" onclick="if(!window.didDrag) window.openModal(this.src)" /></div>
+            </div>
+            <button class="slide-btn slide-prev" onclick="window.slideGo('sliderCertOrbit', -1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <button class="slide-btn slide-next" onclick="window.slideGo('sliderCertOrbit', 1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+            <div class="slide-dots">
+              <span class="slide-dot active" onclick="window.slideTo('sliderCertOrbit', 0)"></span>
+              <span class="slide-dot" onclick="window.slideTo('sliderCertOrbit', 1)"></span>
+              <span class="slide-dot" onclick="window.slideTo('sliderCertOrbit', 2)"></span>
+              <span class="slide-dot" onclick="window.slideTo('sliderCertOrbit', 3)"></span>
+            </div>
+          </div>
+          <div class="cert-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="3" />
+              <path
+                d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83" />
+            </svg>
+          </div>
+          <div class="cert-content">
+            <h3>Orbit Future Academy – AI for Jobs</h3>
+            <p style="text-align: left; font-size: 0.9rem; color: var(--text-light); margin-top: 10px;">
+              <strong>Studi independen</strong>
+              <br>• AI technology logic and concepts, python programming, AI cycle, AI research methods, GPT Chat, professional ethics and corporate skills, entrepreneurship, job readiness and financial literacy skills, final project Developing an application to detect disease in leaves attacked by pests project
+            </p>
+          </div>
+          <div class="cert-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+            Certified
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Let's work together</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+      </div>
+      <p class="contact-intro reveal-up">
+        I'm currently open to new opportunities and collaborations. Whether you have a project in mind,
+        a question, or just want to connect — my inbox is always open!
+      </p>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <a href="mailto:rikkkyurniafitra@gmail.com" class="contact-card" id="contactEmailCard">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">Email</span>
+              <span class="contact-value">rikkkyurniafitra@gmail.com</span>
+            </div>
+          </a>
+          <a href="https://linkedin.com/in/rikkikurniafitra" target="_blank" rel="noopener" class="contact-card"
+            id="contactLinkedInCard">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">linkedin.com/in/rikkikurniafitra</span>
+            </div>
+          </a>
+          <a href="https://bit.ly/portofoliorikkikurnia" target="_blank" rel="noopener" class="contact-card"
+            id="contactPortfolioCard">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">Portfolio</span>
+              <span class="contact-value">bit.ly/portofoliorikkikurnia</span>
+            </div>
+          </a>
+          <a href="https://wa.me/6281234567890" target="_blank" rel="noopener" class="contact-card"
+            id="contactWhatsAppCard">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">WhatsApp</span>
+              <span class="contact-value">+62 823-8613-2481</span>
+            </div>
+          </a>
+        </div>
+        <div class="contact-form-wrapper reveal-right">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="contactName">Your Name</label>
+              <input type="text" id="contactName" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Your Email</label>
+              <input type="email" id="contactEmail" name="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" rows="5"
+                placeholder="Tell me about your project or opportunity..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="contactSubmitBtn">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+            </button>
+          </form>
+          <div class="form-success" id="formSuccess" style="display:none;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+              <polyline points="22 4 12 14.01 9 11.01" />
+            </svg>
+            <h4>Message Sent!</h4>
+            <p>Thank you for reaching out. I'll get back to you soon.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <span class="footer-logo">RKF<span class="logo-dot">.</span></span>
+        <p>Rikki Kurnia Fitra · Full-Stack Developer & AI Enthusiast</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-socials">
+        <a href="https://linkedin.com/in/rikkikurniafitra" target="_blank" rel="noopener" aria-label="LinkedIn"
+          id="footerLinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+          </svg>
+        </a>
+        <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub" id="footerGitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+          </svg>
+        </a>
+        <a href="mailto:rikkkyurniafitra@gmail.com" aria-label="Email" id="footerEmail">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+        </a>
+        <a href="https://wa.me/6282386132481" target="_blank" rel="noopener" aria-label="WhatsApp" id="footerWhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+          </svg>
+        </a>
+      </div>
+      <p class="footer-copy">© 2025 Rikki Kurnia Fitra. Crafted with ❤️ and code.</p>
+    </div>
+  </footer>
+
+  <!-- IMAGE LIGHTBOX MODAL -->
+  <div id="imageModal" class="image-modal">
+    <span class="image-modal-close" onclick="closeModal()">&times;</span>
+    <img class="image-modal-content" id="imgModalSrc">
+  </div>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/6282386132481" target="_blank" rel="noopener" class="floating-wa" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+    </svg>
+  </a>
+
+  <script src="script.js?v=2"></script>
+</body>
+
+</html>
